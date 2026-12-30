@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8081/landscape",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "SunforestX Therapeutics",
+      "hasCanvas": false,
+      "bodyTextLen": 8644,
+      "bodyTextHash": "21c4e1f72d4787034675d8c5b88387cd55606202100a6540db1f54ba14eccacc",
+      "bodyTextPrefix": "Skip to content SUNFORESTX Company MPS Approach Program Landscap",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/landscape-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "SunforestX Therapeutics",
+      "hasCanvas": false,
+      "bodyTextLen": 8588,
+      "bodyTextHash": "adfe995d444bc377b955d0d5fbb0ac83fa65a5367ccfc9df78a821fa588dfb61",
+      "bodyTextPrefix": "Skip to content SUNFORESTX THE LANDSCAPE Enzyme replacement and ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/landscape-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/landscape-built.json"
+}

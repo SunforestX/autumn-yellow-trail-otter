@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8081/condition",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "SunforestX Therapeutics",
+      "hasCanvas": false,
+      "bodyTextLen": 9767,
+      "bodyTextHash": "1db5c9a82d25ee516b7c623060efa5e5aa09f93e1ae19af11c07d126290b75c8",
+      "bodyTextPrefix": "Skip to content SUNFORESTX Company MPS Approach Program Landscap",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/condition-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "SunforestX Therapeutics",
+      "hasCanvas": false,
+      "bodyTextLen": 9711,
+      "bodyTextHash": "ef8bc3676a7d8880e08ffd1230fc72ec58e115306e6f6d1318353024be2f9969",
+      "bodyTextPrefix": "Skip to content SUNFORESTX THE CONDITION MPS is a family of rare",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/condition-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/condition-built.json"
+}

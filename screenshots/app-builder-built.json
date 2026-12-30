@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "SunforestX Therapeutics",
+      "hasCanvas": false,
+      "bodyTextLen": 3288,
+      "bodyTextHash": "49cd5e82705528fd989ee8c02344b02a3209f1f125ca7e7cb31c827e3f203d85",
+      "bodyTextPrefix": "Skip to content SUNFORESTX Company MPS Approach Program Landscap",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "SunforestX Therapeutics",
+      "hasCanvas": false,
+      "bodyTextLen": 3232,
+      "bodyTextHash": "d8dfbd276252ab40c37b24551fe956d80e1af69aff605e5a24fb29b011a86b51",
+      "bodyTextPrefix": "Skip to content SUNFORESTX SUNFORESTX THERAPEUTICS An oral medic",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
