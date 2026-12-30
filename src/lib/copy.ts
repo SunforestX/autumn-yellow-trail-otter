@@ -58,8 +58,8 @@ export const FIELDS: Field[] = [
   f("home.familyCap", "Company", "Why / image caption", "Illustration only. Not a family in this program, and not a patient story."),
 
   f("ap.kicker", "Approach", "Hero / kicker", "The approach"),
-  f("ap.title", "Approach", "Hero / title", "Two jobs, one oral medicine."),
-  f("ap.lede", "Approach", "Hero / paragraph", "Substrate reduction on its own only slows new storage. Clearance on its own only deals with what is already there. SunforestX is built around doing both, in a small molecule that is meant to enter the brain."),
+  f("ap.title", "Approach", "Hero / title", "Dual-mechanism strategy"),
+  f("ap.lede", "Approach", "Hero / paragraph", "Substrate reduction on its own only slows new storage. Clearance on its own only deals with what is already there. SunforestX is built around doing both, with a medicine designed to restore GAG homeostasis, including in the central nervous system (CNS)."),
   f("ap.a1k", "Approach", "Arm one / kicker", "Arm one"),
   f("ap.a1t", "Approach", "Arm one / title", "Turn down new GAG synthesis"),
   f("ap.a1a", "Approach", "Arm one / paragraph 1", "Approved enzyme and gene therapies replace or restore one missing enzyme, so they are locked to one subtype. This program looks upstream, at the linker sugars shared by heparan, heparin, chondroitin and dermatan sulphate. Inhibit that shared step and several subtypes become reachable with one chemical series."),
@@ -132,7 +132,7 @@ export const FIELDS: Field[] = [
   f("pr.decideB", "Program", "Decisions / paragraph 2", "An independent review looks at integrated evidence at set milestones and can recommend advance, optimise, redirect or stop. External work is scoped, quality-checked, and backed by an alternate provider so one laboratory or one vendor cannot stall the program. Intellectual property is planned around composition of matter, the dual-mechanism concept, and possible use in related storage biology — built as the data earn it, not asserted in advance."),
 
   f("eco.kicker", "Ecosystem", "Hero / kicker", "Ecosystem"),
-  f("eco.title", "Ecosystem", "Hero / title", "An Australian program with the partners the work actually needs."),
+  f("eco.title", "Ecosystem", "Hero / title", "Parkville bio-medicinal precinct"),
   f("eco.lede", "Ecosystem", "Hero / paragraph", "SunforestX does not try to own every assay. The company concentrates the program — the hypothesis, the gates, the chemistry logic, the commercial path — and places biology, clinical judgement and specialist studies with institutes and contract partners who already do that work."),
   f("eco.sitesTitle", "Ecosystem", "Sites / title", "Program sites"),
   f("eco.p1t", "Ecosystem", "Sites / platform title", "Company platform"),
@@ -163,7 +163,7 @@ export const FIELDS: Field[] = [
   f("eco.advBody", "Ecosystem", "Advocacy / paragraph", "Therapeutic priorities are checked against what people who live with MPS, and the organisations that represent them, say they need: benefit in the brain, a treatment that can be given by mouth, a cost that health systems can carry, and a change in daily life rather than a biomarker alone. Rare Voices Australia and the paediatric hospital network around the clinical partners are part of that conversation. The site does not publish anyone’s personal story."),
 
   f("en.kicker", "Engage", "Hero / kicker", "Engage"),
-  f("en.title", "Engage", "Hero / title", "Introductions are about the work."),
+  f("en.title", "Engage", "Hero / title", "Join us"),
   f("en.lede", "Engage", "Hero / paragraph", "SunforestX works with clinicians, advocacy groups, contract laboratories, and organisations that fund or partner rare-disease programs. This page describes those conversations. It does not publish private contact details."),
   f("en.useTitle", "Engage", "Conversations / title", "Useful conversations"),
   f("en.u1t", "Engage", "Conversations / clinicians title", "Clinicians"),
@@ -174,8 +174,8 @@ export const FIELDS: Field[] = [
   f("en.u3b", "Engage", "Conversations / laboratories text", "Groups who can run a scoped package: GAG analytics, screening, DMPK, toxicology or synthesis, with a named deliverable."),
   f("en.u4t", "Engage", "Conversations / investors title", "Investors and industry"),
   f("en.u4b", "Engage", "Conversations / investors text", "Partners who want a milestone-gated, capital-efficient rare-disease program and will read a data package rather than a slogan."),
-  f("en.formTitle", "Engage", "Form / title", "Draft an introduction"),
-  f("en.formIntro", "Engage", "Form / introduction", "No public inbox is listed, because none is being published here. Write the note, then copy it and send it through an introduction you already have. Nothing on this form is transmitted or stored by SunforestX."),
+  f("en.formTitle", "Engage", "Form / title", "Contact us"),
+  f("en.formIntro", "Engage", "Form / introduction", "hello@sunforestx.com.au"),
   f("en.org", "Engage", "Form / organisation label", "Organisation"),
   f("en.about", "Engage", "Form / interest label", "What this is about"),
   f("en.i1", "Engage", "Form / interest 1", "Clinical or translational collaboration"),
@@ -334,7 +334,7 @@ export const FIELDS: Field[] = [
   f("mps.a4", "MPS", "Questions / 4 answer", "Families, clinicians, advocates, research partners and anyone assessing the company. It is background, not personal medical guidance. Decisions about an individual’s care belong with their specialist."),
 
   f("ls.kicker", "Landscape", "Hero / kicker", "The landscape"),
-  f("ls.title", "Landscape", "Hero / title", "Enzyme replacement and gene therapy are real. Their limits are real too."),
+  f("ls.title", "Landscape", "Hero / title", "Our mission"),
   f("ls.lede", "Landscape", "Hero / paragraph", "Both classes have changed what is possible in mucopolysaccharidosis. Neither is a pan-MPS medicine, and neither is an oral medicine a child can take at home for years. The account below follows public regulatory reports through December 2026. It is not a treatment recommendation, and approvals move."),
   f("ls.diagTitle", "Landscape", "Paths / title", "Where a diagnosis can go"),
   f("ls.flowLabel", "Landscape", "Paths / flowchart label", "Which approved path exists, by situation"),
