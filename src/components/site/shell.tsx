@@ -2,7 +2,7 @@ import { Link, useRouterState } from "@tanstack/react-router";
 import { Menu, X } from "lucide-react";
 import { useState, type ReactNode } from "react";
 import { useCopy } from "@/components/site/copy";
-import { EditableSection, EditorProvider, slugId, useEditor } from "@/components/site/editor";
+import { EditableSection, EditorProvider, slugId } from "@/components/site/editor";
 
 const NAV = [
   { to: "/", id: "nav.company" },
@@ -25,7 +25,6 @@ export function SiteShell({ children }: { children: ReactNode }) {
 function ShellFrame({ children }: { children: ReactNode }) {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const [open, setOpen] = useState(false);
-  const { editing, setEditing, resetPage } = useEditor();
   const { t } = useCopy();
 
   return (
@@ -60,21 +59,6 @@ function ShellFrame({ children }: { children: ReactNode }) {
               );
             })}
           </nav>
-          <Link
-            to="/words"
-            className={`inline-flex h-11 items-center rounded-full border border-line px-4 text-sm font-medium ${
-              pathname === "/words" ? "bg-teal text-card" : "bg-card"
-            }`}
-          >
-            Wording
-          </Link>
-          <button
-            type="button"
-            className="inline-flex h-11 items-center rounded-full border border-line bg-card px-4 text-sm font-medium"
-            onClick={() => setEditing(!editing)}
-          >
-            {editing ? "Done" : "Edit page"}
-          </button>
           <button
             type="button"
             className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-line bg-card lg:hidden"
@@ -103,20 +87,6 @@ function ShellFrame({ children }: { children: ReactNode }) {
           </nav>
         ) : null}
       </header>
-      {editing ? (
-        <div className="border-b border-line bg-gold-soft px-4 py-3 text-sm text-ink">
-          <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3">
-            <p>Use Size to scale a block, and Delete to hide it. To rewrite the words, open Wording. Changes stay in this browser.</p>
-            <button
-              type="button"
-              className="rounded-full border border-line bg-card px-4 py-2 text-sm"
-              onClick={() => resetPage(`${pathname}::`)}
-            >
-              Reset this page
-            </button>
-          </div>
-        </div>
-      ) : null}
       <main id="content">{children}</main>
       <footer className="border-t border-line bg-teal-deep text-card">
         <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 md:grid-cols-3 md:px-6">
@@ -143,7 +113,7 @@ function ShellFrame({ children }: { children: ReactNode }) {
           <p className="text-sm leading-relaxed text-foam">{t("foot.disclaimer")}</p>
         </div>
         <div className="border-t border-teal px-4 py-4 text-center text-xs text-foam">
-          © {new Date().getFullYear()} SunforestX Therapeutics
+          © {new Date().getFullYear()} SunforestX Therapeutics | ABN 66 682 702 914
         </div>
       </footer>
     </div>

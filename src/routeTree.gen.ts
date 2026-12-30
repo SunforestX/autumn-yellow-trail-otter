@@ -16,7 +16,6 @@ import { Route as EcosystemRouteImport } from './routes/ecosystem'
 import { Route as EngageRouteImport } from './routes/engage'
 import { Route as LandscapeRouteImport } from './routes/landscape'
 import { Route as ProgramRouteImport } from './routes/program'
-import { Route as WordsRouteImport } from './routes/words'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -53,11 +52,6 @@ const ProgramRoute = ProgramRouteImport.update({
   path: '/program',
   getParentRoute: () => rootRouteImport,
 } as any)
-const WordsRoute = WordsRouteImport.update({
-  id: '/words',
-  path: '/words',
-  getParentRoute: () => rootRouteImport,
-} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -67,7 +61,6 @@ export interface FileRoutesByFullPath {
   '/engage': typeof EngageRoute
   '/landscape': typeof LandscapeRoute
   '/program': typeof ProgramRoute
-  '/words': typeof WordsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -77,7 +70,6 @@ export interface FileRoutesByTo {
   '/engage': typeof EngageRoute
   '/landscape': typeof LandscapeRoute
   '/program': typeof ProgramRoute
-  '/words': typeof WordsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -88,7 +80,6 @@ export interface FileRoutesById {
   '/engage': typeof EngageRoute
   '/landscape': typeof LandscapeRoute
   '/program': typeof ProgramRoute
-  '/words': typeof WordsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -100,7 +91,6 @@ export interface FileRouteTypes {
     | '/engage'
     | '/landscape'
     | '/program'
-    | '/words'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -110,7 +100,6 @@ export interface FileRouteTypes {
     | '/engage'
     | '/landscape'
     | '/program'
-    | '/words'
   id:
     | '__root__'
     | '/'
@@ -120,7 +109,6 @@ export interface FileRouteTypes {
     | '/engage'
     | '/landscape'
     | '/program'
-    | '/words'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -131,7 +119,6 @@ export interface RootRouteChildren {
   EngageRoute: typeof EngageRoute
   LandscapeRoute: typeof LandscapeRoute
   ProgramRoute: typeof ProgramRoute
-  WordsRoute: typeof WordsRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -185,13 +172,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProgramRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/words': {
-      id: '/words'
-      path: '/words'
-      fullPath: '/words'
-      preLoaderRoute: typeof WordsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
   }
 }
 
@@ -203,7 +183,6 @@ const rootRouteChildren: RootRouteChildren = {
   EngageRoute: EngageRoute,
   LandscapeRoute: LandscapeRoute,
   ProgramRoute: ProgramRoute,
-  WordsRoute: WordsRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
